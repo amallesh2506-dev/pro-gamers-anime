@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+data/
+native-data/
+node_modules/
+*.tmp
+*.exe

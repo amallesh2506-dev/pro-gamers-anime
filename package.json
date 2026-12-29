@@ -1,0 +1,8 @@
+{
+  "name": "pro-gamers-anime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tamil and English anime library with viewer accounts and admin access",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.cjs" }
+}
